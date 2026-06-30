@@ -1,0 +1,53 @@
+# File cấu hình và log
+*.log
+*.tmp
+*.temp
+*.cache
+
+# File môi trường
+.env
+.env.local
+.env.*.local
+
+# Thư mục cache và session
+cache/
+sessions/
+temp/
+
+# Thư mục vendor (nếu dùng Composer)
+vendor/
+
+# File hệ thống
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE và Editor
+.vscode/
+.idea/
+*.sublime-*
+*.swp
+*.swo
+*~
+
+# File backup
+*.bak
+*.backup
+*.old
+
+# Thư mục upload (giữ cấu trúc nhưng không đẩy file)
+images/avatars/*
+images/products/*
+images/logo/*
+!images/avatars/.gitkeep
+!images/products/.gitkeep
+!images/logo/.gitkeep
+
+# File database
+*.sql
+*.sqlite
+*.db
+
+# File cấu hình local
+config.local.php
+connect.local.php
